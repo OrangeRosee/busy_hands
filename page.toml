@@ -1,0 +1,46 @@
+# The mod's page in the Sunrise catalog, which Starling shows too. The name, author and icon come from sunrise-mod.toml.
+summary = "First-person arms that hold your items and act out what you do: blow combos, two-handed bows, throws, eating, swimming and more."
+description = """
+First-person arms that hold your items and act out what you do, made for Starling on Android.
+
+The pictures were taken in Horizon on a computer with Lively Hands, the mod Busy Hands is made from. The moves are the same.
+
+- **Visible arms**: your own skin's arms hold tools, blocks, food and other items, in either hand.
+- **Attacks** follow one another in combos, and each kind of weapon and tool has its own.
+- **Using items**: placing blocks, opening doors, tilling, shearing, pouring, casting and throwing have moves of their own.
+- **Bows, crossbows, tridents and shields**: the other hand draws the string, a loyal trident is beckoned back and caught, and a shield swings up.
+- **Lanterns and buckets** swing from the hand; slime and honey blocks wobble.
+- **Eating, drinking, walking, jumping, falling, sneaking, swimming, crawling, climbing and gliding**.
+- **Inspecting**: press I to look an item over. On a phone, give that key a touch button of its own.
+
+Each kind of motion has its own switch in Options > Mods, with one slider for strength. Texts are in English and Russian. Maps keep the game's own look.
+
+Client only: it changes your own first-person view, not reach, speed or damage, and other players don't see it.
+
+**Where it was played:** in Starling on Android, which needs a 64-bit ARM phone for native mods. It also compiles for Sunrise on a computer, but it hasn't been played there yet.
+
+**Credits:** Busy Hands is the author's own Horizon mod Lively Hands, made over for Starling. Many of the moves were modelled on a public video of [Punchy!](https://modrinth.com/mod/punchy-fpa) by Godku: arm positions were measured from its frames and used as keyframes. This is a separate mod, not made or endorsed by Punchy!'s author, and it contains none of its files or code.
+"""
+categories = ["utility"]
+homepage = "https://github.com/OrangeRosee/busy_hands"
+issues = "https://github.com/OrangeRosee/busy_hands/issues"
+
+[[screenshots]]
+path = "page/sword.jpg"
+caption = "A sword blow from a combo (Lively Hands in Horizon on a computer)"
+
+[[screenshots]]
+path = "page/bow.jpg"
+caption = "Drawing a bow with both hands (Lively Hands in Horizon on a computer)"
+
+[[screenshots]]
+path = "page/pickaxe.jpg"
+caption = "Mining with a pickaxe (Lively Hands in Horizon on a computer)"
+
+[[screenshots]]
+path = "page/bucket.jpg"
+caption = "Pouring out a bucket of water (Lively Hands in Horizon on a computer)"
+
+[[screenshots]]
+path = "page/lantern.jpg"
+caption = "A lantern swinging from the hand (Lively Hands in Horizon on a computer)"

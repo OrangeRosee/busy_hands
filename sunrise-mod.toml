@@ -1,0 +1,12 @@
+id = "busy_hands"
+name = "Busy Hands"
+version = "0.1.0"
+description = "First-person arms that hold your items and move with you: blow combos, two-handed bows, throws, eating, climbing, swinging lanterns and more."
+authors = ["OrangeRosee"]
+license = "MIT"
+credits = "Many moves were modelled on a public video of Punchy! by Godku. None of its files or code is used."
+side = "client"
+
+[native]
+game = "26.3"
+sunrise = "814d486a73389a36d02a4e5b1e04e43edd13a439"
